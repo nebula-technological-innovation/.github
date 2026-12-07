@@ -1,25 +1,38 @@
 # Nebula Technological Innovation
 
-**AI-native business automation · AetherTech AI · Developer tools · Secure software infrastructure**
+**AI-native software engineering · AetherTech AI · Agent orchestration · Developer platforms**
 
-Nebula Technological Innovation is a founder-led technology business based in Colorado, United States. We develop software for business automation, AI-enabled applications, developer workflows, model access, and accountable operations.
+Founder-led technology development in Colorado, United States, led by Christian Roe. Nebula develops modular software for intelligent automation, AI applications, developer productivity, and secure digital infrastructure within the broader Roe Acquisitions portfolio.
 
-## Our technology portfolio
+[Website](https://nebulahq.work/) · [Service inquiries](https://nebulahq.work/offers) · [Company overview](https://github.com/nebula-technological-innovation/nebula-agency) · [Public repositories](https://github.com/nebula-technological-innovation?tab=repositories)
 
-- **AetherTech AI:** model gateways, model-integrated applications, coding and reasoning workflows
-- **Atlas:** governed agent orchestration and business workflow automation
-- **Aether IDE and Helix:** developer environments, supporting tooling and SDKs
-- **Draco and infrastructure:** security-oriented components, identity, operational controls and integrations
-- **Research:** operating-system, cloud and Aether Lens concepts at differing research and prototype stages
+## Technology portfolio
+
+| Program | Engineering focus |
+| --- | --- |
+| AetherTech AI | Model access, AI applications, local inference and provider integration |
+| Atlas & Jarvis | Governed agent orchestration, accountable automation and operational workflows |
+| Aether IDE, Helix & Orion | Developer environments, coding assistants, CLI tooling and SDKs |
+| Nebula infrastructure & Draco | Cloud and systems engineering, identity, security-oriented components and operational controls |
+| Aether Lens & emerging technology | AR, device integration and exploratory research |
+| Business technology | Commerce, workflow automation, document systems and hospitality software |
+
+## Explore our public work
+
+- [Nebula Agency](https://github.com/nebula-technological-innovation/nebula-agency) — public company and service overview.
+- [Aether IDE](https://github.com/nebula-technological-innovation/aether-ide) — developer tooling project.
+- [Repository directory](https://github.com/orgs/nebula-technological-innovation/repositories) — browse publicly available repositories.
+
+## Engineering principles
+
+We emphasize modular systems, local and hosted AI options, explicit approval boundaries, security testing, evidence-led releases, traceability, and respect for upstream open-source licenses. Individual repositories retain their own documentation, licensing and release status.
 
 ## Working with us
 
-Nebula offers scoped technology discovery, architectural assessment, and qualified automation services. Availability depends on the specific product or engagement. Not all projects in the organization are shipped, supported, or commercially available.
+Nebula offers scoped technology discovery, architectural assessment and qualified automation services, subject to engagement-specific availability and agreement. For business inquiries, use the [company service page](https://nebulahq.work/offers).
 
-**[Website](https://nebulahq.work/)** · **[Service inquiries](https://nebulahq.work/offers)** · **[Public company overview](https://github.com/nebula-technological-innovation/nebula-agency)**
+## Project maturity and governance
 
-## Engineering and governance
+Our portfolio includes research, prototypes, internal engineering, historical projects and potential commercial offerings. Not every repository is actively maintained, deployed, customer-ready or commercially available. Most core product repositories are private.
 
-We emphasize modular systems, local and hosted AI options, explicit approval boundaries, security testing, evidence-led releases, and traceability. Most core product repositories are private. Public repositories may include historical work, educational examples, prototypes or source with distinct licenses.
-
-**Investor and partner note:** A repository is evidence of development activity, not proof of deployed commercial readiness, collected revenue, legal IP assignment, certification, or valuation. Those claims require separate documentation and verification.
+Repository presence, development activity and local test results are not proof of production certification, collected revenue, exclusive IP ownership, legal assignment or valuation. Such claims require independent supporting evidence. Public and third-party code remains subject to its applicable licenses and attribution requirements.
